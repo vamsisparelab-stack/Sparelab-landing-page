@@ -1,0 +1,57 @@
+{
+  "categories": [
+    {
+      "title": "Engine Parts",
+      "count": "34,120 items",
+      "icon": "Cog"
+    },
+    {
+      "title": "Braking Systems",
+      "count": "18,490 items",
+      "icon": "Disc3"
+    },
+    {
+      "title": "Suspension & Steering",
+      "count": "22,300 items",
+      "icon": "SlidersHorizontal"
+    },
+    {
+      "title": "Tyres & Wheels",
+      "count": "14,800 items",
+      "icon": "CircleDot"
+    },
+    {
+      "title": "Lubricants & Fluids",
+      "count": "8,900 items",
+      "icon": "Droplets"
+    },
+    {
+      "title": "Electrical & Sensors",
+      "count": "27,150 items",
+      "icon": "BatteryCharging"
+    },
+    {
+      "title": "Filters & Intake",
+      "count": "12,600 items",
+      "icon": "Funnel"
+    },
+    {
+      "title": "Lighting & Bulbs",
+      "count": "15,400 items",
+      "icon": "Lightbulb"
+    },
+    {
+      "title": "Body & Panels",
+      "count": "19,800 items",
+      "icon": "Car"
+    },
+    {
+      "title": "Interior & Trims",
+      "count": "10,240 items",
+      "icon": "Armchair"
+    }
+  ],
+  "eyebrow": "Catalog architecture",
+  "title": "Core automotive categories",
+  "description": "Blueprinted OEM/OES components organized across 10 specialized functional domains."
+}

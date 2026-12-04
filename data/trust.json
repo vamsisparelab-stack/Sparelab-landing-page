@@ -1,0 +1,32 @@
+{
+  "trustCards": [
+    {
+      "icon": "ShieldCheck",
+      "tag": "Vehicle & personal privacy",
+      "title": "Customer Data Protection",
+      "text": "Vehicle details, customer service history, and enquiry data are stored securely and kept confidential.",
+      "assurance": "Confidential owner records"
+    },
+    {
+      "icon": "BriefcaseBusiness",
+      "tag": "Garage & supplier protection",
+      "title": "Secure Business Information",
+      "text": "Trade margins, client lists, vendor quotes, and commercial records remain private to your business.",
+      "assurance": "Private trade negotiations"
+    },
+    {
+      "icon": "CloudCheck",
+      "tag": "Cloud security",
+      "title": "Encrypted Cloud Infrastructure",
+      "text": "Platform communications and sensitive records are safeguarded through encrypted cloud infrastructure.",
+      "assurance": "Protected cloud channels"
+    }
+  ],
+  "eyebrow": "Your data. Your business. Protected.",
+  "description": "In an industry built on trust, SpareLab protects sensitive vehicle records, confidential garage-vendor negotiations, quotes, and customer communications.",
+  "title": "Customer and business data.",
+  "highlight": "Safe, secure, and encrypted in the cloud.",
+  "bannerTitle": "Built for trust between customers and automotive businesses:",
+  "bannerDescription": "SpareLab keeps information shared across the automotive marketplace safe, private, and protected.",
+  "linkLabel": "Learn about Trust & Safety"
+}

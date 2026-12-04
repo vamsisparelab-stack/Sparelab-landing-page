@@ -1,0 +1,34 @@
+{
+  "searchTabs": [
+    {
+      "id": "part",
+      "label": "Part Name / OEM Number",
+      "placeholder": "#6R0615301 Ventilated Front Brake Disc"
+    },
+    {
+      "id": "vin",
+      "label": "VIN / Reg Chassis",
+      "placeholder": "Enter VIN or registration chassis number"
+    },
+    {
+      "id": "vehicle",
+      "label": "Make / Model / Year",
+      "placeholder": "e.g. Volkswagen Polo GT · 2018"
+    }
+  ],
+  "quickFilters": [
+    "Brake Systems",
+    "Suspension & Struts",
+    "Electrical",
+    "Transmission",
+    "Lubricants"
+  ],
+  "emptyMessage": "Enter a part, VIN, or vehicle to search the network.",
+  "submitLabel": "Search Network",
+  "filtersLabel": "Quick filters:",
+  "requestLabel": "Request custom / unlisted part",
+  "tabListLabel": "Search type",
+  "inputLabel": "Search parts network",
+  "clearLabel": "Clear search",
+  "resultsMessage": "Showing verified matches for “{query}”"
+}

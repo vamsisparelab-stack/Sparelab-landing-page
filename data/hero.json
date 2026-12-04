@@ -1,0 +1,26 @@
+{
+  "eyebrow": "Genuine OE parts first",
+  "certification": "ISO 9001 sourced",
+  "title": "Everything your vehicle needs.",
+  "highlight": "Connected around you.",
+  "description": "Tell us your vehicle and what you need. Sparelab sources genuine OE parts first from verified, authorised vendors, with fitment checked against your exact trim and every quote clearly classified.",
+  "servicesLabel": "Explore Services",
+  "garageLabel": "Find a Garage",
+  "benefits": [
+    {
+      "icon": "ShieldCheck",
+      "title": "Private & Protected",
+      "detail": "Anonymized B2B bids"
+    },
+    {
+      "icon": "Zap",
+      "title": "Local Ecosystem",
+      "detail": "Sub-4hr dispatch"
+    },
+    {
+      "icon": "CheckCircle2",
+      "title": "Vehicle-First Match",
+      "detail": "100% VIN guarantee"
+    }
+  ]
+}

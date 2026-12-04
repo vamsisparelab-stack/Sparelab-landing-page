@@ -1,0 +1,21 @@
+{
+  "links": [
+    {
+      "href": "#services",
+      "label": "Products & Services"
+    },
+    {
+      "href": "#workflow",
+      "label": "How It Works"
+    },
+    {
+      "href": "#vendors",
+      "label": "For Vendors"
+    }
+  ],
+  "label": "Main navigation",
+  "closeMenu": "Close menu",
+  "openMenu": "Open menu",
+  "signIn": "Sign In",
+  "getStarted": "Get Started"
+}

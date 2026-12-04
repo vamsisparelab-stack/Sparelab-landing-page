@@ -1,0 +1,144 @@
+{
+  "vendorLabel": "For suppliers & distributors",
+  "vendorTitle": "Your inventory deserves",
+  "vendorHighlight": "a better marketplace.",
+  "contactPrompt": "Prefer to talk first?",
+  "brandBadge": "Genuine OE-first sourcing",
+  "signoff": "Built around your vehicle",
+  "emailHref": "mailto:hello@sparelab.co.in?subject=Vendor%20onboarding%20on%20Sparelab",
+  "email": "hello@sparelab.co.in",
+  "registrationHref": "https://dev.sparelab.co.in/register?type=vendor",
+  "onboardingTitle": "Become a Sparelab vendor",
+  "vendorIntro": "Connect your genuine parts inventory with serious workshops, garages, and fleets — through one trusted, professionally managed channel.",
+  "brandDescription": "Sparelab sources genuine OE parts first from verified, authorised vendors, with fitment checked and every quote clearly classified.",
+  "copyright": "© 2026 SpareLab Technologies. All rights reserved. · Automotive B2B Network",
+  "benefits": [
+    "Qualified buyers ready to purchase",
+    "One simple inventory upload",
+    "Verified payment before dispatch",
+    "Sparelab manages the relationship",
+    "Detailed VIN and fitment requests",
+    "A badge that distinguishes genuine stock"
+  ],
+  "onboarding": [
+    {
+      "title": "Share your business",
+      "description": "Tell us your brands and inventory"
+    },
+    {
+      "title": "Complete verification",
+      "description": "GST, authorisations, and references"
+    },
+    {
+      "title": "Go live",
+      "description": "Upload stock and receive qualified RFQs"
+    }
+  ],
+  "columns": [
+    {
+      "title": "Product",
+      "links": [
+        {
+          "href": "#featured",
+          "label": "OEM Catalogue"
+        },
+        {
+          "href": "#services",
+          "label": "VIN Match Engine"
+        },
+        {
+          "href": "#workflow",
+          "label": "Real-Time Tracking"
+        },
+        {
+          "href": "#services",
+          "label": "B2B Integrations"
+        }
+      ]
+    },
+    {
+      "title": "Solutions",
+      "links": [
+        {
+          "href": "#featured",
+          "label": "OEM Catalogue"
+        },
+        {
+          "href": "#vendors",
+          "label": "Distributor Network"
+        },
+        {
+          "href": "#workflow",
+          "label": "Procurement Hubs"
+        },
+        {
+          "href": "#about",
+          "label": "About OE-first Sourcing"
+        }
+      ]
+    },
+    {
+      "title": "Company",
+      "links": [
+        {
+          "href": "#about",
+          "label": "About Sparelab"
+        },
+        {
+          "href": "#footer",
+          "label": "Careers"
+        },
+        {
+          "href": "#footer",
+          "label": "Press & Media"
+        },
+        {
+          "href": "#footer",
+          "label": "Contact Sales"
+        }
+      ]
+    },
+    {
+      "title": "Resources",
+      "links": [
+        {
+          "href": "#workflow",
+          "label": "How it works"
+        },
+        {
+          "href": "#services",
+          "label": "Parts catalogue"
+        },
+        {
+          "href": "#footer",
+          "label": "Help centre"
+        },
+        {
+          "href": "#footer",
+          "label": "Trust & Safety"
+        }
+      ]
+    }
+  ],
+  "legalLinks": [
+    {
+      "href": "#footer",
+      "label": "Privacy"
+    },
+    {
+      "href": "#footer",
+      "label": "Terms"
+    },
+    {
+      "href": "#footer",
+      "label": "Compliance"
+    },
+    {
+      "href": "#footer",
+      "label": "Security"
+    }
+  ],
+  "verified": "Sourced through verified suppliers",
+  "secure": "Secure procurement, protected data",
+  "quality": "ISO 9001 aligned quality processes"
+}

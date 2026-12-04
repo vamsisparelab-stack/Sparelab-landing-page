@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "title": "SpareLab | Automotive procurement, connected",
+    "description": "A trusted automotive procurement network connecting vehicle owners, workshops, and verified parts suppliers."
+  },
+  "telemetryHeading": {
+    "eyebrow": "Enterprise telemetry",
+    "title": "Unified communication & live tracking",
+    "description": "Operational tools designed for real-time buyer-supplier coordination and quality-audited delivery."
+  },
+  "pageLoading": "Loading SpareLab",
+  "vehicleLoading": "Loading vehicle preview",
+  "telemetryLoading": "Loading communication and tracking",
+  "homeLabel": "SpareLab home",
+  "brandName": "Spare",
+  "brandSuffix": "Lab",
+  "tagline": "Automotive procurement platform",
+  "vehicleUnavailable": "Vehicle preview unavailable",
+  "backToTop": "Back to top",
+  "scrollProgress": "Page scroll progress",
+  "themeLabels": {
+    "light": "Switch to light mode",
+    "dark": "Switch to dark mode"
+  },
+  "themeDrive": {
+    "light": {
+      "title": "Day mode engaged",
+      "subtitle": "Morning drive"
+    },
+    "dark": {
+      "title": "Night mode engaged",
+      "subtitle": "After-hours drive"
+    },
+    "brand": "SpareLab"
+  }
+}

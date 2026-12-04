@@ -1,0 +1,83 @@
+{
+  "stats": [
+    {
+      "value": 120,
+      "suffix": "+",
+      "title": "Verified Vendors",
+      "description": "Direct Tier-1 & authorised suppliers"
+    },
+    {
+      "value": 24,
+      "suffix": "",
+      "title": "Cities Served",
+      "description": "Expanding across major metro hubs"
+    },
+    {
+      "value": 15000,
+      "suffix": "+",
+      "title": "Parts in Catalogue",
+      "description": "Verified with 100% VIN fitment guarantee"
+    },
+    {
+      "value": 98,
+      "suffix": "%",
+      "title": "On-Time Fulfilment",
+      "description": "Sub-4 hour bay arrival rate"
+    }
+  ],
+  "brands": [
+    {
+      "name": "Maruti Suzuki",
+      "icon": "siSuzuki"
+    },
+    {
+      "name": "Tata Motors",
+      "icon": "siTata"
+    },
+    {
+      "name": "Mahindra",
+      "icon": "siMahindra"
+    },
+    {
+      "name": "Toyota",
+      "icon": "siToyota"
+    },
+    {
+      "name": "Hyundai",
+      "icon": "siHyundai"
+    },
+    {
+      "name": "Volkswagen",
+      "icon": "siVolkswagen"
+    },
+    {
+      "name": "Honda",
+      "icon": "siHonda"
+    },
+    {
+      "name": "Kia",
+      "icon": "siKia"
+    },
+    {
+      "name": "Škoda",
+      "icon": "siSkoda"
+    },
+    {
+      "name": "Renault",
+      "icon": "siRenault"
+    },
+    {
+      "name": "MG",
+      "icon": "siMg"
+    },
+    {
+      "name": "BMW",
+      "icon": "siBmw"
+    }
+  ],
+  "statsLabel": "Sparelab network at a glance",
+  "brandsLabel": "Supported automotive brands",
+  "brandListLabel": "Supported vehicle brands",
+  "brandHeadline": "Supported vehicle brands & OEM networks",
+  "fitment": "100% VIN fitment across 45,000+ models"
+}

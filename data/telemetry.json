@@ -1,0 +1,83 @@
+{
+  "requestedParts": [
+    {
+      "partName": "Oil filter",
+      "quantity": 1,
+      "unit": "Nos"
+    },
+    {
+      "partName": "Air filter",
+      "quantity": 1,
+      "unit": "Nos"
+    },
+    {
+      "partName": "Brake pads",
+      "quantity": 1,
+      "unit": "Set"
+    }
+  ],
+  "enquiryStages": {
+    "enquiry": {
+      "title": "Enquiry",
+      "description": "Three part requests sent to Apex Tech Autospares."
+    },
+    "quotation": {
+      "title": "Quotation",
+      "description": "A quote for all three requested parts is ready."
+    },
+    "purchase": {
+      "title": "Purchase",
+      "description": "Quote accepted and purchase confirmed with the supplier."
+    },
+    "delivered": {
+      "title": "Delivered",
+      "description": "All requested parts delivered to your workshop."
+    }
+  },
+  "enquiryNumber": "ENQ-SL-8842",
+  "vendorDescription": "Verified Tier-1 Distro · Bay 4 Node",
+  "encryptionLabel": "Encrypted RFQ",
+  "unitLabel": "Quantity type",
+  "createdTitle": "Enquiry created.",
+  "quoteSummary": "{count} items · {vendor}",
+  "taxLabel": "incl. taxes",
+  "acceptedLabel": "Quote Accepted",
+  "trackingTitle": "Consignment telemetry",
+  "certificateDescription": "Filter authenticity and delivery details",
+  "certificateLink": "View certificate",
+  "assuranceLabel": "SpareLab quality assurance",
+  "vendorInitials": "AT",
+  "vendorName": "Apex Tech Autospares",
+  "cartTitle": "Enquiry cart",
+  "partLabel": "Part name",
+  "quantityLabel": "Quantity",
+  "price": "₹3,250",
+  "certificateTitle": "Digital QA Certificate",
+  "doneLabel": "Done",
+  "createdMessage": "We're checking availability for all three requested parts.",
+  "quotedParts": "Oil filter, air filter & brake pads",
+  "quoteLabel": "Quote",
+  "totalLabel": "Total quote",
+  "acceptLabel": "Accept Quote",
+  "readyLabel": "Quote ready",
+  "receivedLabel": "Enquiry received",
+  "awaitingLabel": "Awaiting enquiry",
+  "completeLabel": "Complete",
+  "progressLabel": "In progress",
+  "upcomingLabel": "Upcoming",
+  "itemsLabel": "Enquiry cart items",
+  "typingLabel": "Automatically entering requested parts",
+  "sendLabel": "Automatically sending part request",
+  "stepsLabel": "Consignment progress",
+  "closeLabel": "Close certificate",
+  "typingPlaceholder": "Adding requested parts...",
+  "enquiryLabel": "Enquiry",
+  "certificateBanner": "Digital QA Certificate #QA-89104",
+  "certificateReference": "Certificate #QA-89104 · Order #SL-8842-MH",
+  "certificateChecks": [
+    "Oil filter authenticity verified",
+    "Air filter specification verified",
+    "Brake pad set and supplier order confirmed",
+    "Delivery handoff recorded"
+  ]
+}

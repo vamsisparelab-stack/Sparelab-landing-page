@@ -1,0 +1,73 @@
+{
+  "workflow": [
+    {
+      "number": "01",
+      "title": "Raise an enquiry",
+      "description": "Tell us the part number, name, or send a photo, along with your vehicle brand, model, and trim. A VIN helps us confirm exact fitment.",
+      "note": "Part number, name, photo, or VIN",
+      "icon": "Search"
+    },
+    {
+      "number": "02",
+      "title": "We source from verified vendors",
+      "description": "Our procurement team searches its network of verified, authorised vendors for genuine OE parts. No market haggling required.",
+      "note": "Genuine OE parts sourced first",
+      "icon": "Zap"
+    },
+    {
+      "number": "03",
+      "title": "Get a clear quote",
+      "description": "Review one consolidated quote with the part, OE / OEM / OES classification, price, and delivery time. No hidden charges.",
+      "note": "Classification on every quote",
+      "icon": "ClipboardCheck"
+    },
+    {
+      "number": "04",
+      "title": "Accept and pay securely",
+      "description": "Accept the quote and pay by UPI QR or bank transfer. Your order is confirmed to the vendor only after payment is verified.",
+      "note": "Payment verified before confirmation",
+      "icon": "LockKeyhole"
+    },
+    {
+      "number": "05",
+      "title": "Track your order",
+      "description": "Follow your order from confirmation through dispatch, with updates in your Sparelab chat — the same thread where your enquiry began.",
+      "note": "Updates in your enquiry chat",
+      "icon": "Activity"
+    },
+    {
+      "number": "06",
+      "title": "Delivered to your door",
+      "description": "The right part arrives at your workshop or fleet yard. If there is a wrong part or quality issue, our team handles the return with the vendor.",
+      "note": "Returns handled with the vendor",
+      "icon": "Truck"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "One RFQ in the morning and the genuine part is at my workshop by evening. Sparelab has replaced three phone calls and a market run.",
+      "name": "Ravi Kumar",
+      "role": "RK Auto Garage, Bengaluru",
+      "initials": "RK"
+    },
+    {
+      "quote": "For a 40-vehicle fleet, downtime is everything. Verified OE parts with a clear quote before we commit — that's why we moved our sourcing here.",
+      "name": "Meera Nair",
+      "role": "Fleet operations, Chennai",
+      "initials": "MN"
+    },
+    {
+      "quote": "As a vendor, I list my stock once and get serious, ready-to-buy demand. Payments are clean and the process is transparent.",
+      "name": "Imran Shaikh",
+      "role": "Authorised parts distributor, Pune",
+      "initials": "IS"
+    }
+  ],
+  "eyebrow": "The Sparelab process",
+  "title": "From enquiry to delivery",
+  "highlight": "in six steps.",
+  "description": "A clear journey from your first request to the right part at your workshop or fleet yard.",
+  "reviewsEyebrow": "What buyers and sellers say",
+  "reviewsTitle": "Trusted on both sides of every order.",
+  "ratingLabel": "5 out of 5 stars"
+}
