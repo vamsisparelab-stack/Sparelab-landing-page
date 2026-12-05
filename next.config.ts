@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const isGitHubPagesBuild = process.env.GITHUB_PAGES === "true";
-const basePath = isGitHubPagesBuild ? "/frontend-mockup" : "";
+const basePath = process.env.GITHUB_PAGES_BASE_PATH ?? "/Sparelab-landing-page";
 
 const nextConfig: NextConfig = isGitHubPagesBuild
   ? {

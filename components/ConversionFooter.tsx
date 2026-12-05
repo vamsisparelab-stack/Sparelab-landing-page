@@ -29,10 +29,11 @@ export default function ConversionFooter() {
                 </span>
                 <h2>
                   {footer.vendorTitle}
-                  <br />{footer.vendorHighlight}
+                  <br />{" "}
+                  {footer.vendorHighlight}
                 </h2>
                 <p className="vendor-intro">{footer.vendorIntro}</p>
-                <ul className="vendor-benefits grid max-w-[700px] grid-cols-2 gap-x-[22px] gap-y-[10px] mt-6 max-[520px]:grid-cols-1 max-[520px]:gap-y-[7px]">
+                <ul className="vendor-benefits grid max-w-[700px] grid-cols-2 gap-x-[22px] gap-y-[10px] mt-6 mb-[17px] max-[520px]:grid-cols-1 max-[520px]:gap-y-[7px]">
                   {footer.benefits.map((benefit) => (
                     <li key={benefit}>
                       <Check size={14} /> {benefit}

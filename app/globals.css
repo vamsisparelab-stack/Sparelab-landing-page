@@ -1990,16 +1990,9 @@ button:focus-visible {
   color: var(--vendor-muted);
 }
 .conversion-card ul {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-  margin: 14px 0 17px;
   padding: 0;
   list-style: none;
-  color: #564c5a;
   font-size: 10px;
-}
-.conversion-card--vendor ul {
   color: var(--vendor-copy);
 }
 .conversion-card li {
@@ -2038,7 +2031,7 @@ button:focus-visible {
   line-height: 1.06;
   letter-spacing: -2px;
 }
-.conversion-card--vendor > .conversion-content > .vendor-intro {
+.vendor-main > .vendor-intro {
   max-width: 620px;
   color: #d7cdda;
   font-size: 12px;
@@ -2112,10 +2105,7 @@ button:focus-visible {
   width: 100%;
   justify-content: center;
 }
-.conversion-card
-  > .conversion-content
-  > .vendor-onboarding-panel
-  > .vendor-contact {
+.vendor-onboarding-panel > .vendor-contact {
   max-width: none;
   margin-top: 11px;
   text-align: center;

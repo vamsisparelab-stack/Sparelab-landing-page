@@ -17,7 +17,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 The `Deploy to GitHub Pages` workflow publishes the static frontend from the `main` branch to:
 
-`https://VamsiTirumanyam.github.io/frontend-mockup/`
+`https://vamsisparelab-stack.github.io/Sparelab-landing-page/`
 
 In the repository settings, enable **Pages → Build and deployment → GitHub Actions**. Each push to `main` then builds and deploys the site automatically.
 
