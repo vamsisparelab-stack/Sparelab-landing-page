@@ -10,7 +10,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import site from "@/data/site.json";
+import { useLanding } from "@/components/LandingProvider";
 import { SYSTEM_THEME_QUERY, THEME_STORAGE_KEY } from "./themeSettings";
 
 export type Theme = "light" | "dark";
@@ -84,6 +84,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     }
 
     try {
+      if (window.parent !== window && new URLSearchParams(location.search).has("cmsPreview")) return;
       window.localStorage.setItem(THEME_STORAGE_KEY, nextTheme);
     } catch {
       // The theme can still be changed when browser storage is blocked.
@@ -104,6 +105,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 }
 
 function ThemeDrive({ theme }: { theme: Theme }) {
+  const site = useLanding().site;
   const { title, subtitle } = site.themeDrive[theme];
 
   return (

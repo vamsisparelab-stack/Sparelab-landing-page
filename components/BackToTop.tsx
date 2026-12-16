@@ -1,6 +1,6 @@
 "use client";
 
-import site from "@/data/site.json";
+import { useLanding } from "@/components/LandingProvider";
 import { ArrowUp } from "lucide-react";
 import { useEffect, useState } from "react";
 
@@ -10,6 +10,7 @@ type ScrollPosition = {
 };
 
 export default function BackToTop() {
+  const site = useLanding().site;
   const [scrollPosition, setScrollPosition] = useState<ScrollPosition>({
     progress: 0,
     visible: false,

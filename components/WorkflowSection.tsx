@@ -1,4 +1,6 @@
-import process from "@/data/workflow.json";
+"use client";
+
+import { useLanding } from "@/components/LandingProvider";
 import {
   Activity,
   Check,
@@ -20,14 +22,14 @@ const workflowIcons: Record<string, LucideIcon> = {
   Zap,
 };
 
-const workflow = process.workflow.map(({ icon, ...item }) => ({
-  ...item,
-  icon: workflowIcons[icon],
-}));
-
-const testimonials = process.testimonials;
-
 export default function WorkflowSection() {
+  const process = useLanding().workflow;
+  const workflow = process.workflow.map(({ icon, ...item }) => ({
+    ...item,
+    icon: workflowIcons[icon],
+  }));
+
+  const testimonials = process.testimonials;
   return (
     <section
       className="workflow-section page-container relative z-[1]"

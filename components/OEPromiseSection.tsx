@@ -1,8 +1,11 @@
-import oePromise from "@/data/oe-promise.json";
+"use client";
+
+import { useLanding } from "@/components/LandingProvider";
 import { CheckCircle2 } from "lucide-react";
 import { Eyebrow } from "./Shared";
 
 export default function OEPromiseSection() {
+  const oePromise = useLanding()["oe-promise"];
   return (
     <section
       className="oe-promise-section page-container relative z-[1]"

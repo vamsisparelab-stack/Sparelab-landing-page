@@ -1,4 +1,6 @@
-import network from "@/data/network.json";
+"use client";
+
+import { useLanding } from "@/components/LandingProvider";
 import {
   siBmw,
   siHonda,
@@ -16,7 +18,6 @@ import {
 import { eyebrowDotClassName } from "./Shared";
 import StatCounters from "./StatCounters";
 
-const stats = network.stats;
 
 const brandsIcons: Record<string, typeof siBmw> = {
   siBmw,
@@ -33,12 +34,13 @@ const brandsIcons: Record<string, typeof siBmw> = {
   siVolkswagen,
 };
 
-const brands = network.brands.map(({ icon, ...item }) => ({
-  ...item,
-  icon: brandsIcons[icon],
-}));
-
 export default function StatsBrandsSection() {
+  const network = useLanding().network;
+  const stats = network.stats;
+  const brands = network.brands.map(({ icon, ...item }) => ({
+    ...item,
+    icon: brandsIcons[icon],
+  }));
   return (
     <>
       <section

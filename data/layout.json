@@ -1,0 +1,24 @@
+{
+  "sections": [
+    "navigation",
+    "hero",
+    "network",
+    "trust",
+    "search",
+    "products",
+    "oe-promise",
+    "workflow",
+    "telemetry",
+    "categories",
+    "footer",
+    "backToTop"
+  ],
+  "signInHref": "#footer",
+  "getStartedHref": "#vendors",
+  "servicesHref": "#services",
+  "garageHref": "#workflow",
+  "catalogHref": "#services",
+  "searchHref": "#footer",
+  "trustHref": "#footer",
+  "homeHref": "#top"
+}

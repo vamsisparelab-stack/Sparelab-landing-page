@@ -1,4 +1,6 @@
-import catalog from "@/data/categories.json";
+"use client";
+
+import { useLanding } from "@/components/LandingProvider";
 import {
   Armchair,
   ArrowUpRight,
@@ -28,12 +30,12 @@ const categoriesIcons: Record<string, LucideIcon> = {
   SlidersHorizontal,
 };
 
-const categories = catalog.categories.map(({ icon, ...item }) => ({
-  ...item,
-  icon: categoriesIcons[icon],
-}));
-
 export default function CategoriesSection() {
+  const catalog = useLanding().categories;
+  const categories = catalog.categories.map(({ icon, ...item }) => ({
+    ...item,
+    icon: categoriesIcons[icon],
+  }));
   return (
     <section
       className="categories-section page-container relative z-[1]"
@@ -45,8 +47,8 @@ export default function CategoriesSection() {
         description={catalog.description}
       />
       <div className="category-grid grid grid-cols-5 gap-[10px] max-[760px]:grid-cols-3 max-[520px]:grid-cols-2 max-[520px]:gap-2">
-        {categories.map(({ title, count, icon: Icon }) => (
-          <a key={title} className="category-card group" href="#featured">
+        {categories.map(({ title, count, href, icon: Icon }) => (
+          <a key={title} className="category-card group" href={href ?? "#featured"}>
             <span className={`${iconTileClassName} size-8`}>
               <Icon size={19} strokeWidth={1.8} aria-hidden="true" />
             </span>

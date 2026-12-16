@@ -1,13 +1,12 @@
 "use client";
 
-import inventory from "@/data/products.json";
+import { useLanding, type Landing } from "@/components/LandingProvider";
 import { ArrowLeft, ArrowRight, Check } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Eyebrow } from "./Shared";
 import { publicAssetPath } from "./publicAssetPath";
 import { useViewport } from "./useViewport";
 
-const products = inventory.products;
 
 function getProductStep(grid: HTMLDivElement) {
   const firstCard = grid.firstElementChild;
@@ -27,7 +26,7 @@ const carouselArrowClassName =
   "pointer-events-auto absolute top-1/2 grid size-[38px] -translate-y-1/2 cursor-pointer place-items-center rounded-full border border-[#e1d8e7] bg-white text-(--green-dark) shadow-[0_3px_10px_rgb(40_22_48_/_16%)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--green)";
 
 type ProductCardProps = {
-  product: (typeof products)[number];
+  product: Landing["products"]["products"][number];
   quantity: number;
   added: boolean;
   onQuantityChange: (change: number) => void;
@@ -41,6 +40,7 @@ function ProductCard({
   onQuantityChange,
   onToggleOrder,
 }: ProductCardProps) {
+  const inventory = useLanding().products;
   return (
     <article className="product-card phone:flex-[0_0_88%] phone:snap-start">
       <div className="product-card__image">
@@ -146,6 +146,8 @@ function ProductCard({
 }
 
 export default function ProductsSection() {
+  const { products: inventory, layout } = useLanding();
+  const products = inventory.products;
   const productGridRef = useRef<HTMLDivElement>(null);
   const lastInteractionAt = useRef(-Infinity);
   const carouselVisible = useViewport(productGridRef);
@@ -264,7 +266,7 @@ export default function ProductsSection() {
           <h2><strong className="font-bold">{inventory.title}</strong> {inventory.highlight}</h2>
           <p>{inventory.description}</p>
         </div>
-        <a className="text-link" href="#services">
+        <a className="text-link" href={layout.catalogHref}>
           {inventory.catalogLabel} <ArrowRight size={15} />
         </a>
       </div>

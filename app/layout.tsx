@@ -1,10 +1,7 @@
-import site from "@/data/site.json";
-import type { Metadata } from "next";
+import { LandingProvider } from "@/components/LandingProvider";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { SYSTEM_THEME_QUERY, THEME_STORAGE_KEY } from "@/components/themeSettings";
 import "./globals.css";
-
-export const metadata: Metadata = site.metadata;
 
 const themeBootstrap = `
   const systemTheme = window.matchMedia(${JSON.stringify(SYSTEM_THEME_QUERY)}).matches
@@ -41,7 +38,9 @@ export default function RootLayout({
         suppressHydrationWarning
         className="bg-(--mint-bg) font-sans text-(--ink) antialiased transition-[background-color,color] duration-350 ease-[ease] selection:bg-(--green) selection:text-white"
       >
-        <ThemeProvider>{children}</ThemeProvider>
+        <LandingProvider>
+          <ThemeProvider>{children}</ThemeProvider>
+        </LandingProvider>
       </body>
     </html>
   );

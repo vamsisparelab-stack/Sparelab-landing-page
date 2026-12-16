@@ -1,6 +1,6 @@
 "use client";
 
-import vehicle from "@/data/vehicle-categories.json";
+import { useLanding } from "@/components/LandingProvider";
 import dynamic from "next/dynamic";
 import { useRef, useState } from "react";
 import { VehicleLoading } from "@/components/LoadingIndicator";
@@ -29,23 +29,23 @@ const CAR_ROTATION = -Math.PI / 2;
 const CATEGORY_ARC_RADIUS_X = 40;
 const CATEGORY_ARC_RADIUS_Y = 30;
 
-const categories = vehicle.categories.map((category, index) => {
-  const intervals = Math.max(vehicle.categories.length - 1, 1);
-  const angle = Math.PI * (1 - index / intervals);
-  const leftPercent = 50 + CATEGORY_ARC_RADIUS_X * Math.cos(angle);
-  const topPercent = 55 - CATEGORY_ARC_RADIUS_Y * Math.sin(angle);
-
-  return {
-    ...category,
-    Icon: categoryIcons[category.icon],
-    position: {
-      left: leftPercent.toFixed(2) + "%",
-      top: topPercent.toFixed(2) + "%",
-    },
-  };
-});
-
 export default function HoldingVehicleStage() {
+  const vehicle = useLanding()["vehicle-categories"];
+  const categories = vehicle.categories.map((category, index) => {
+    const intervals = Math.max(vehicle.categories.length - 1, 1);
+    const angle = Math.PI * (1 - index / intervals);
+    const leftPercent = 50 + CATEGORY_ARC_RADIUS_X * Math.cos(angle);
+    const topPercent = 55 - CATEGORY_ARC_RADIUS_Y * Math.sin(angle);
+
+    return {
+      ...category,
+      Icon: categoryIcons[category.icon],
+      position: {
+        left: leftPercent.toFixed(2) + "%",
+        top: topPercent.toFixed(2) + "%",
+      },
+    };
+  });
   const [activeCategory, setActiveCategory] = useState(categories[0]?.id);
   const sceneRef = useRef<HTMLDivElement>(null);
   const shouldLoad = useViewport(sceneRef, { rootMargin: "160px 0px", once: true });

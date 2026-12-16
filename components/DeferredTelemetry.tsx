@@ -1,6 +1,6 @@
 "use client";
 
-import site from "@/data/site.json";
+import { useLanding } from "@/components/LandingProvider";
 import dynamic from "next/dynamic";
 import { useRef } from "react";
 import { LoadingIndicator } from "./LoadingIndicator";
@@ -23,15 +23,20 @@ function TelemetrySkeleton() {
 
 const TelemetryPanel = dynamic(() => import("./TelemetrySection"), {
   ssr: false,
-  loading: () => (
+  loading: TelemetryLoading,
+});
+
+function TelemetryLoading() {
+  const site = useLanding().site;
+  return (
     <div className="relative">
       <TelemetrySkeleton />
       <div className="absolute inset-0 grid place-items-center">
         <LoadingIndicator label={site.telemetryLoading} />
       </div>
     </div>
-  ),
-});
+  );
+}
 
 export default function DeferredTelemetry() {
   const ref = useRef<HTMLDivElement>(null);

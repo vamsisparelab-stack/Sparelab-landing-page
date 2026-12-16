@@ -1,4 +1,6 @@
-import site from "@/data/site.json";
+"use client";
+
+import { useLanding } from "@/components/LandingProvider";
 import { CarFront, Wrench } from "lucide-react";
 import type { ReactNode } from "react";
 
@@ -6,10 +8,11 @@ export const iconTileClassName =
   "grid shrink-0 place-items-center rounded-[10px] bg-linear-to-br from-[#faf2ff] to-[#e9ddfc] text-brand-700 ring-1 ring-inset ring-brand-600/10 theme-dark:from-[#43224f] theme-dark:to-[#2e1739] theme-dark:text-[#ebc6fb] theme-dark:ring-white/10";
 
 export function Wordmark({ footer = false }: { footer?: boolean }) {
+  const { site, layout } = useLanding();
   return (
     <a
       className={`wordmark${footer ? " wordmark--footer" : ""}`}
-      href="#top"
+      href={layout.homeHref}
       aria-label={site.homeLabel}
     >
       <span className="brand-icon">
