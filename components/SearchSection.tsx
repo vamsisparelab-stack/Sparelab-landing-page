@@ -1,12 +1,12 @@
 "use client";
 
-import search from "@/data/search.json";
+import { useLanding } from "@/components/LandingProvider";
 import { ArrowRight, Search, X } from "lucide-react";
 import { useRef, useState, type FormEvent } from "react";
 
-const searchTabs = search.searchTabs;
-
 export default function SearchSection() {
+  const { search, layout } = useLanding();
+  const searchTabs = search.searchTabs;
   const [activeTab, setActiveTab] = useState(searchTabs[0]);
   const [searchQuery, setSearchQuery] = useState(searchTabs[0].placeholder);
   const [searchMessage, setSearchMessage] = useState("");
@@ -108,7 +108,7 @@ export default function SearchSection() {
               {item}
             </button>
           ))}
-          <a href="#footer">
+          <a href={layout.searchHref}>
             {search.requestLabel} <ArrowRight size={13} />
           </a>
         </div>

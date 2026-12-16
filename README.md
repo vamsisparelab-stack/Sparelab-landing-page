@@ -27,3 +27,14 @@ In the repository settings, enable **Pages → Build and deployment → GitHub A
 - `app/globals.css` — brand tokens, responsive layout, and component styles
 - `app/layout.tsx` — root layout and page metadata
 - `components/` — theme provider, toggle, and scroll transitions
+
+## Published CMS content
+
+The browser requests the published homepage and its colors on each page load from
+`https://cms-backend-89u2.onrender.com/api/v1/public/pages/home` and
+`/api/v1/public/pages/home/design`. Publish changes in the CMS and reload the site.
+The site also works as a GitHub Pages static export. It does not load local JSON.
+
+To use another backend, set `NEXT_PUBLIC_CMS_URL` to its origin before building.
+For local development, put `NEXT_PUBLIC_CMS_URL=http://localhost:4000` in
+`.env.local` and restart Next.js. See CMS-PREVIEW.md for private editor previews.

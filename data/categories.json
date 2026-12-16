@@ -3,52 +3,62 @@
     {
       "title": "Engine Parts",
       "count": "34,120 items",
-      "icon": "Cog"
+      "icon": "Cog",
+      "href": "#featured"
     },
     {
       "title": "Braking Systems",
       "count": "18,490 items",
-      "icon": "Disc3"
+      "icon": "Disc3",
+      "href": "#featured"
     },
     {
       "title": "Suspension & Steering",
       "count": "22,300 items",
-      "icon": "SlidersHorizontal"
+      "icon": "SlidersHorizontal",
+      "href": "#featured"
     },
     {
       "title": "Tyres & Wheels",
       "count": "14,800 items",
-      "icon": "CircleDot"
+      "icon": "CircleDot",
+      "href": "#featured"
     },
     {
       "title": "Lubricants & Fluids",
       "count": "8,900 items",
-      "icon": "Droplets"
+      "icon": "Droplets",
+      "href": "#featured"
     },
     {
       "title": "Electrical & Sensors",
       "count": "27,150 items",
-      "icon": "BatteryCharging"
+      "icon": "BatteryCharging",
+      "href": "#featured"
     },
     {
       "title": "Filters & Intake",
       "count": "12,600 items",
-      "icon": "Funnel"
+      "icon": "Funnel",
+      "href": "#featured"
     },
     {
       "title": "Lighting & Bulbs",
       "count": "15,400 items",
-      "icon": "Lightbulb"
+      "icon": "Lightbulb",
+      "href": "#featured"
     },
     {
       "title": "Body & Panels",
       "count": "19,800 items",
-      "icon": "Car"
+      "icon": "Car",
+      "href": "#featured"
     },
     {
       "title": "Interior & Trims",
       "count": "10,240 items",
-      "icon": "Armchair"
+      "icon": "Armchair",
+      "href": "#featured"
     }
   ],
   "eyebrow": "Catalog architecture",

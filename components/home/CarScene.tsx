@@ -21,7 +21,7 @@ import {
 import * as THREE from "three";
 import { VehicleLoading } from "@/components/LoadingIndicator";
 import { publicAssetPath } from "@/components/publicAssetPath";
-import site from "@/data/site.json";
+import { cmsUrl, useLanding } from "@/components/LandingProvider";
 
 if (typeof window !== "undefined") {
   const previousThreeLogger = THREE.getConsoleFunction();
@@ -43,7 +43,7 @@ if (typeof window !== "undefined") {
   });
 }
 
-const vehicleModelPath = publicAssetPath("/models/vehicle.glb");
+const originalCar = publicAssetPath("/models/vehicle.glb");
 
 type CarSceneProps = {
   targetRotation: number;
@@ -51,7 +51,7 @@ type CarSceneProps = {
 };
 
 class VehiclePreviewBoundary extends Component<
-  { children: ReactNode },
+  { children: ReactNode; message: string; fallback?: ReactNode },
   { failed: boolean }
 > {
   state = { failed: false };
@@ -62,9 +62,10 @@ class VehiclePreviewBoundary extends Component<
 
   render() {
     if (this.state.failed) {
+      if (this.props.fallback) return this.props.fallback;
       return (
         <p role="status" className="vehicle-stage__status">
-          {site.vehicleUnavailable}
+          {this.props.message}
         </p>
       );
     }
@@ -78,8 +79,8 @@ function SceneReady({ onReady }: { onReady: () => void }) {
   return null;
 }
 
-function CarModel({ targetRotation }: { targetRotation: number }) {
-  const { scene } = useGLTF(vehicleModelPath);
+function CarModel({ targetRotation, url }: { targetRotation: number; url: string }) {
+  const { scene } = useGLTF(url);
   const groupRef = useRef<THREE.Group>(null);
 
   const model = useMemo(() => {
@@ -97,15 +98,22 @@ function CarModel({ targetRotation }: { targetRotation: number }) {
     const size = bounds.getSize(new THREE.Vector3());
     const center = bounds.getCenter(new THREE.Vector3());
 
-    car.position.copy(center).negate();
+    car.position.sub(center);
 
     const longestSide = Math.max(size.x, size.y, size.z);
     const centeredModel = new THREE.Group();
-    if (longestSide > 0) centeredModel.scale.setScalar(5.8 / longestSide);
+    if (longestSide <= 0) throw new Error("The vehicle has no visible geometry");
+    const scale = 5.8 / longestSide;
+    centeredModel.scale.setScalar(scale);
+    if (url !== originalCar) {
+      // Keep the wheels on the same platform for different body heights.
+      centeredModel.position.y = (size.y * scale) / 2 - 0.47;
+      if (size.x > size.z) centeredModel.rotation.y = Math.PI / 2;
+    }
     centeredModel.add(car);
 
     return centeredModel;
-  }, [scene]);
+  }, [scene, url]);
 
   useFrame((_, deltaSeconds) => {
     const group = groupRef.current;
@@ -127,10 +135,11 @@ function CarModel({ targetRotation }: { targetRotation: number }) {
 }
 
 function CarCanvas({
+  url,
   targetRotation,
   visible,
   onReady,
-}: CarSceneProps & { onReady: () => void }) {
+}: CarSceneProps & { url: string; onReady: () => void }) {
   return (
     <Canvas
       frameloop={visible ? "always" : "never"}
@@ -177,7 +186,7 @@ function CarCanvas({
           polar={[-0.06, 0.06]}
           azimuth={[-Math.PI / 2, Math.PI / 2]}
         >
-          <CarModel targetRotation={targetRotation} />
+          <CarModel url={url} targetRotation={targetRotation} />
         </PresentationControls>
 
         <ContactShadows
@@ -196,7 +205,7 @@ function CarCanvas({
   );
 }
 
-function VehiclePreview(props: CarSceneProps) {
+function VehiclePreview(props: CarSceneProps & { url: string }) {
   const [ready, setReady] = useState(false);
   const onReady = useCallback(() => setReady(true), []);
 
@@ -209,12 +218,19 @@ function VehiclePreview(props: CarSceneProps) {
 }
 
 export default function CarScene(props: CarSceneProps) {
+  const { site, vehicleModel } = useLanding();
+  const preset = vehicleModel === "audi" || vehicleModel === "mercedes-benz" || vehicleModel === "mg";
+  const url = preset ? `${cmsUrl.replace(/\/$/, "")}/api/v1/public/vehicles/${vehicleModel}.glb` : originalCar;
+  const original = <VehiclePreview {...props} url={originalCar} />;
   return (
-    <VehiclePreviewBoundary>
-      <VehiclePreview {...props} />
+    <VehiclePreviewBoundary key={url} message={site.vehicleUnavailable}>
+      {preset ? (
+        <VehiclePreviewBoundary message={site.vehicleUnavailable} fallback={original}>
+          <VehiclePreview {...props} url={url} />
+        </VehiclePreviewBoundary>
+      ) : original}
     </VehiclePreviewBoundary>
   );
 }
 
-useGLTF.preload(vehicleModelPath);
 useEnvironment.preload({ preset: "studio" });

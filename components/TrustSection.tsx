@@ -1,4 +1,6 @@
-import trust from "@/data/trust.json";
+"use client";
+
+import { useLanding } from "@/components/LandingProvider";
 import type { LucideIcon } from "lucide-react";
 import {
   ArrowRight,
@@ -15,12 +17,12 @@ const trustCardsIcons: Record<string, LucideIcon> = {
   CloudCheck,
 };
 
-const trustCards = trust.trustCards.map(({ icon, ...item }) => ({
-  ...item,
-  icon: trustCardsIcons[icon],
-}));
-
 export default function TrustSection() {
+  const { trust, layout } = useLanding();
+  const trustCards = trust.trustCards.map(({ icon, ...item }) => ({
+    ...item,
+    icon: trustCardsIcons[icon],
+  }));
   return (
     <section
       className="trust-section page-container relative z-[1]"
@@ -59,7 +61,7 @@ export default function TrustSection() {
           <strong>{trust.bannerTitle}</strong>{" "}
           {trust.bannerDescription}
         </p>
-        <a href="#footer">
+        <a href={layout.trustHref}>
           {trust.linkLabel} <ArrowRight size={14} />
         </a>
       </div>

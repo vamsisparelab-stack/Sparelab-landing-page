@@ -1,10 +1,11 @@
 "use client";
 
-import site from "@/data/site.json";
+import { useLanding } from "@/components/LandingProvider";
 import { Moon, Sun } from "lucide-react";
 import { useTheme } from "./ThemeProvider";
 
 export default function ThemeToggle() {
+  const site = useLanding().site;
   const { theme, toggleTheme, isTransitioning } = useTheme();
   const nextTheme = theme === "dark" ? "light" : "dark";
 

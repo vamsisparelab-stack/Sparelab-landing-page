@@ -1,4 +1,6 @@
-import site from "@/data/site.json";
+"use client";
+
+import { useLanding } from "@/components/LandingProvider";
 export function LoadingIndicator({ label }: { label: string }) {
   return (
     <div role="status" className="loading-indicator">
@@ -9,6 +11,7 @@ export function LoadingIndicator({ label }: { label: string }) {
 }
 
 export function VehicleLoading({ pending = true }: { pending?: boolean }) {
+  const site = useLanding().site;
   return (
     <>
       <div className="vehicle-stage__loading loading-placeholder" aria-hidden="true" />

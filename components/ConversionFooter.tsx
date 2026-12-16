@@ -1,4 +1,6 @@
-import footer from "@/data/footer.json";
+"use client";
+
+import { useLanding } from "@/components/LandingProvider";
 import {
   ArrowRight,
   BadgeCheck,
@@ -10,6 +12,7 @@ import {
 import { Wordmark } from "./Shared";
 
 export default function ConversionFooter() {
+  const footer = useLanding().footer;
   return (
     <>
       <section

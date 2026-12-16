@@ -1,12 +1,13 @@
 "use client";
 
-import navigation from "@/data/navigation.json";
+import { useLanding } from "@/components/LandingProvider";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { useRef, useState } from "react";
 import ThemeToggle from "@/components/ThemeToggle";
 import { Wordmark } from "./Shared";
 
 export default function Header() {
+  const { navigation, layout } = useLanding();
   const [menuOpen, setMenuOpen] = useState(false);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
 
@@ -44,10 +45,10 @@ export default function Header() {
           ))}
         </nav>
         <div className="nav-actions flex items-center gap-[22px] max-[760px]:gap-3 max-[520px]:gap-[9px]">
-          <a className="sign-in" href="#footer">
+          <a className="sign-in" href={layout.signInHref}>
             {navigation.signIn}
           </a>
-          <a className="button button--primary button--nav" href="#vendors">
+          <a className="button button--primary button--nav" href={layout.getStartedHref}>
             {navigation.getStarted}{" "}
             <span className="grid size-[22px] place-items-center rounded-full bg-white/22 text-[13px]">
               <ArrowUpRight size={14} aria-hidden="true" />

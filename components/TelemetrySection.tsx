@@ -1,6 +1,6 @@
 "use client";
 
-import demo from "@/data/telemetry.json";
+import { useLanding, type Landing } from "@/components/LandingProvider";
 import {
   ArrowUpRight,
   Check,
@@ -27,12 +27,9 @@ const stages = [
 
 type EnquiryStage = (typeof stages)[number]["id"];
 
-const { enquiryNumber, requestedParts } = demo;
-const quoteSummary = demo.quoteSummary
-  .replace("{count}", String(requestedParts.length))
-  .replace("{vendor}", () => demo.vendorName);
-
 export default function TelemetryPanel() {
+  const demo = useLanding().telemetry;
+  const { requestedParts } = demo;
   const [message, setMessage] = useState("");
   const [submittedCount, setSubmittedCount] = useState(0);
   const enquiryItems = requestedParts.slice(0, submittedCount);
@@ -69,7 +66,7 @@ export default function TelemetryPanel() {
       if (typingInterval !== undefined) window.clearInterval(typingInterval);
       if (sendTimeout !== undefined) window.clearTimeout(sendTimeout);
     };
-  }, [hasEnteredViewport, submittedCount]);
+  }, [hasEnteredViewport, submittedCount, requestedParts]);
 
   useEffect(() => {
     if (stage !== "enquiry" && stage !== "purchase") {
@@ -103,12 +100,19 @@ export default function TelemetryPanel() {
 
 type EnquiryChatProps = {
   stage: EnquiryStage | null;
-  items: typeof requestedParts;
+  items: Landing["telemetry"]["requestedParts"];
   message: string;
   onAcceptQuote: () => void;
 };
 
 function EnquiryChat({ stage, items, message, onAcceptQuote }: EnquiryChatProps) {
+  const demo = useLanding().telemetry;
+const { enquiryNumber, requestedParts } = demo;
+const quoteSummary = demo.quoteSummary
+  .replace("{count}", String(requestedParts.length))
+  .replace("{vendor}", () => demo.vendorName);
+
+
   const enquiryCreated = stage !== null;
   const quoteReady = enquiryCreated && stage !== "enquiry";
   const acceptedQuote = stage === "purchase" || stage === "delivered";
@@ -228,6 +232,8 @@ function TrackingCard({ stage, onViewCertificate }: {
   stage: EnquiryStage | null;
   onViewCertificate: () => void;
 }) {
+  const demo = useLanding().telemetry;
+  const { enquiryNumber } = demo;
   const stageIndex = stages.findIndex(({ id }) => id === stage);
 
   return (
@@ -307,6 +313,7 @@ function TrackingCard({ stage, onViewCertificate }: {
 function CertificateDialog({ certificateDialog }: {
   certificateDialog: RefObject<HTMLDialogElement | null>;
 }) {
+  const demo = useLanding().telemetry;
   const titleId = useId();
 
   return (
